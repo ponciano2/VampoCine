@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <title>Vampo Cine | Filmes e Séries</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>🎬 Vampo Cine</h1>
+</header>
+
+<main>
+  <section>
+    <h2>🔥 Filmes Populares</h2>
+    <div class="row" id="popular"></div>
+  </section>
+
+  <section>
+    <h2>🆕 Lançamentos</h2>
+    <div class="row" id="now_playing"></div>
+  </section>
+
+  <section>
+    <h2>⭐ Mais Bem Avaliados</h2>
+    <div class="row" id="top_rated"></div>
+  </section>
+
+  <section>
+    <h2>📺 Séries Populares</h2>
+    <div class="row" id="tv_popular"></div>
+  </section>
+</main>
+
+<div id="modal">
+  <div class="modal-content">
+    <button class="close-btn" onclick="closeModal()">✖</button>
+    <iframe id="trailer" allowfullscreen></iframe>
+  </div>
+</div>
+
+
+<script src="script.js"></script>
+</body>
+</html>
